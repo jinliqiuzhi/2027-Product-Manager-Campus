@@ -1,7 +1,59 @@
 {
-  "updated": "2026-12-22",
-  "from": "2026-11-23",
+  "updated": "2026-12-23",
+  "from": "2026-11-24",
   "jobs": [
+    {
+      "id": 1219733,
+      "title": "IT产品经理",
+      "company": "银河德睿",
+      "brand": "银河德睿",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/oA9GK2o47Pc222Nfp1aJHUi.png",
+      "company_tags": [],
+      "url": "https://galaxyderivatives.jobs.feishu.cn/index/position/7722012517753030962/detail",
+      "status": "open",
+      "cities": [
+        "上海"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "上海",
+          "city": "上海"
+        }
+      ],
+      "recruit_type": "campus",
+      "category": "产品",
+      "subcategory": "产品经理",
+      "category_l3": "数据产品经理",
+      "education_min": "bachelor",
+      "years_min": 2,
+      "years_max": null,
+      "industries": [
+        "金融"
+      ],
+      "majors": [
+        "金融工程",
+        "计算机类"
+      ],
+      "graduation_requirement": "计算机、金融工程或相关专业本科或以上学历，2年以上相关工作经验，或研究生学历应届生。\n应届生可实习者优先。",
+      "major_requirement": "计算机、金融工程或相关专业本科或以上学历",
+      "major_status": "required",
+      "overseas_students": null,
+      "experience_level": "1_3",
+      "experience_requirement": "2年以上相关工作经验，或研究生学历应届生。",
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "需求分析与文档撰写能力"
+      ],
+      "posted_at": "2026-12-21T22:35:35.068000",
+      "first_seen_at": "2026-12-22T19:09:39.930384",
+      "last_seen_at": "2026-12-22T19:13:34.540198"
+    },
     {
       "id": 1217869,
       "title": "工业软件产品策划岗(J14324)",
@@ -62,14 +114,14 @@
       ],
       "posted_at": "2026-12-21T07:23:17",
       "first_seen_at": "2026-12-21T19:27:43.213874",
-      "last_seen_at": "2026-12-21T19:29:56.022805"
+      "last_seen_at": "2026-12-22T19:27:31.237429"
     },
     {
       "id": 1218276,
       "title": "原厂PM",
       "company": "云汉芯城",
       "brand": "云汉芯城",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/1tYQp142smlbLGZS4jfP3O.ico",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/3houXK3lHNzO16xYXZ2lHXKL.png",
       "company_tags": [
         "unicorn",
         "foreign",
@@ -122,14 +174,14 @@
       ],
       "posted_at": "2026-12-21T02:52:09",
       "first_seen_at": "2026-12-21T20:04:14.109307",
-      "last_seen_at": "2026-12-21T20:05:25.514115"
+      "last_seen_at": "2026-12-22T20:02:24.833686"
     },
     {
       "id": 1217956,
       "title": "产品线规划与管理岗（2027届-惠州）",
       "company": "德赛西威",
       "brand": "德赛西威",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/2U6Umu2g4lK022RKGq4bWbaL.ico",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/1DEI2N3oN0sI4C5xZC2uFNmY.png",
       "company_tags": [
         "listed"
       ],
@@ -185,14 +237,14 @@
       ],
       "posted_at": "2026-12-20T23:45:08.284000",
       "first_seen_at": "2026-12-21T19:37:50.879055",
-      "last_seen_at": "2026-12-21T19:40:14.778093"
+      "last_seen_at": "2026-12-22T19:37:36.031123"
     },
     {
       "id": 1217951,
       "title": "产品线规划与管理岗（2027届-惠州）",
       "company": "德赛西威",
       "brand": "德赛西威",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/2U6Umu2g4lK022RKGq4bWbaL.ico",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/1DEI2N3oN0sI4C5xZC2uFNmY.png",
       "company_tags": [
         "listed"
       ],
@@ -243,7 +295,7 @@
       ],
       "posted_at": "2026-12-20T23:45:08.284000",
       "first_seen_at": "2026-12-21T19:37:34.773401",
-      "last_seen_at": "2026-12-21T19:38:20.496490"
+      "last_seen_at": "2026-12-22T19:37:19.365101"
     },
     {
       "id": 1217453,
@@ -304,14 +356,14 @@
       ],
       "posted_at": "2026-12-20T23:20:48.426000",
       "first_seen_at": "2026-12-21T19:10:16.289244",
-      "last_seen_at": "2026-12-21T20:29:28.664126"
+      "last_seen_at": "2026-12-22T19:12:42.090862"
     },
     {
       "id": 1217289,
       "title": "航运管理岗",
       "company": "中远海运（广州）有限公司",
       "brand": "中远海运",
-      "company_logo_url": null,
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/lB0gSiTz3cskYp4tTc1F.png",
       "company_tags": [
         "soe"
       ],
@@ -361,74 +413,7 @@
       ],
       "posted_at": "2026-12-20T16:00:00",
       "first_seen_at": "2026-12-21T19:06:03.131071",
-      "last_seen_at": "2026-12-21T20:37:39.177930"
-    },
-    {
-      "id": 1217618,
-      "title": "文创设计（应届）",
-      "company": "中青旅博汇（北京）会展运营管理有限公司",
-      "brand": "中青旅博汇会展运营管理",
-      "company_logo_url": null,
-      "company_tags": [
-        "listed"
-      ],
-      "url": "https://www.iguopin.com/job/detail?id=232268202573305854",
-      "status": "open",
-      "cities": [
-        "深圳"
-      ],
-      "locations": [
-        {
-          "country": "CN",
-          "province": "广东",
-          "city": "深圳"
-        }
-      ],
-      "recruit_type": "campus",
-      "category": "产品",
-      "subcategory": "产品经理",
-      "category_l3": "产品经理",
-      "education_min": "master",
-      "years_min": null,
-      "years_max": null,
-      "industries": [
-        "传媒/文娱"
-      ],
-      "majors": [
-        "市场营销",
-        "文化产业管理",
-        "产品设计",
-        "工艺美术"
-      ],
-      "graduation_requirement": "文创设计（应届）",
-      "major_requirement": "学历背景：硕士及以上学历，文化产业管理、产品设计、市场营销、工艺美术、历史文化等相关专业优先；有文创产品开发、礼品开发、IP衍生品开发等校园经历优先。",
-      "major_status": "unknown",
-      "overseas_students": null,
-      "experience_level": "fresh",
-      "experience_requirement": "应届生",
-      "graduation_years": [],
-      "accepts_fresh_grad": true,
-      "deadline": null,
-      "internship": null,
-      "salary_min": null,
-      "salary_max": null,
-      "skills": [
-        "文创产品开发专业知识",
-        "产品开发全流程（调研、创意、设计、生产、落地）",
-        "创意策划能力",
-        "审美能力",
-        "Office办公软件（Word、Excel、PPT）",
-        "基础的图文处理能力",
-        "供应链资源整合能力",
-        "成本控制意识",
-        "市场洞察力",
-        "沟通协调能力",
-        "文字表达能力",
-        "问题解决能力"
-      ],
-      "posted_at": "2026-12-19T16:00:00",
-      "first_seen_at": "2026-12-21T19:19:40.928312",
-      "last_seen_at": "2026-12-21T19:55:43.419084"
+      "last_seen_at": "2026-12-22T19:05:27.716726"
     },
     {
       "id": 1216295,
@@ -485,7 +470,7 @@
       ],
       "posted_at": "2026-12-18T03:24:45",
       "first_seen_at": "2026-12-18T20:56:22.032278",
-      "last_seen_at": "2026-12-21T20:50:43.643004"
+      "last_seen_at": "2026-12-22T20:58:23.501003"
     },
     {
       "id": 1215206,
@@ -548,7 +533,7 @@
       ],
       "posted_at": "2026-12-18T01:27:57",
       "first_seen_at": "2026-12-18T19:05:12.212532",
-      "last_seen_at": "2026-12-21T19:05:18.683591"
+      "last_seen_at": "2026-12-22T19:05:26.485304"
     },
     {
       "id": 1215283,
@@ -585,11 +570,13 @@
       "majors": [
         "数学类",
         "统计学",
+        "人工智能",
+        "计算机类",
         "计算机科学与技术",
         "软件工程"
       ],
-      "graduation_requirement": "2027届获得本科及以上学历，计算机科学与技术、软件工程、数学、统计学等理工科专业优先",
-      "major_requirement": "计算机科学与技术、软件工程、数学、统计学等理工科专业优先",
+      "graduation_requirement": "2027届获得本科及以上学历，计算机科学与技术、人工智能、软件工程、数学、统计学等理工科专业优先；",
+      "major_requirement": "2027届获得本科及以上学历，计算机科学与技术、人工智能、软件工程、数学、统计学等理工科专业优先；\n计算机专业、Coding能力，有编程经验优先；",
       "major_status": "unknown",
       "overseas_students": null,
       "experience_level": "fresh",
@@ -603,13 +590,11 @@
       "salary_min": null,
       "salary_max": null,
       "skills": [
-        "TPM或中后台产品",
-        "大模型",
-        "数据生产、评估和处理链路"
+        "大模型"
       ],
       "posted_at": "2026-12-17T22:48:24.459000",
       "first_seen_at": "2026-12-18T19:14:44.660808",
-      "last_seen_at": "2026-12-21T19:10:16.289244"
+      "last_seen_at": "2026-12-22T21:12:43.693743"
     },
     {
       "id": 1215340,
@@ -670,7 +655,7 @@
       ],
       "posted_at": "2026-12-17T16:00:00",
       "first_seen_at": "2026-12-18T19:19:33.233823",
-      "last_seen_at": "2026-12-21T19:19:40.928312"
+      "last_seen_at": "2026-12-22T19:19:51.901227"
     },
     {
       "id": 1215338,
@@ -743,7 +728,7 @@
       ],
       "posted_at": "2026-12-17T16:00:00",
       "first_seen_at": "2026-12-18T19:19:33.233823",
-      "last_seen_at": "2026-12-21T19:19:40.928312"
+      "last_seen_at": "2026-12-22T19:19:51.901227"
     },
     {
       "id": 1215194,
@@ -802,7 +787,7 @@
       ],
       "posted_at": "2026-12-17T16:00:00",
       "first_seen_at": "2026-12-18T19:07:01.508016",
-      "last_seen_at": "2026-12-21T19:06:49.544489"
+      "last_seen_at": "2026-12-22T19:06:30.610643"
     },
     {
       "id": 1215192,
@@ -875,7 +860,7 @@
       ],
       "posted_at": "2026-12-17T16:00:00",
       "first_seen_at": "2026-12-18T19:07:01.508016",
-      "last_seen_at": "2026-12-21T19:06:49.544489"
+      "last_seen_at": "2026-12-22T19:06:30.610643"
     },
     {
       "id": 1213684,
@@ -940,7 +925,7 @@
       ],
       "posted_at": "2026-12-17T02:14:32",
       "first_seen_at": "2026-12-17T19:24:20.160974",
-      "last_seen_at": "2026-12-21T19:23:03.512154"
+      "last_seen_at": "2026-12-22T19:23:05.554832"
     },
     {
       "id": 1213599,
@@ -1006,7 +991,7 @@
       ],
       "posted_at": "2026-12-17T02:14:32",
       "first_seen_at": "2026-12-17T19:19:58.526257",
-      "last_seen_at": "2026-12-21T19:20:28.424455"
+      "last_seen_at": "2026-12-22T19:20:44.781968"
     },
     {
       "id": 1213685,
@@ -1062,7 +1047,7 @@
       ],
       "posted_at": "2026-12-17T02:13:13",
       "first_seen_at": "2026-12-17T19:24:20.160974",
-      "last_seen_at": "2026-12-21T19:23:03.512154"
+      "last_seen_at": "2026-12-22T19:23:05.554832"
     },
     {
       "id": 1213600,
@@ -1118,66 +1103,7 @@
       ],
       "posted_at": "2026-12-17T02:13:13",
       "first_seen_at": "2026-12-17T19:19:58.526257",
-      "last_seen_at": "2026-12-21T19:20:28.424455"
-    },
-    {
-      "id": 1213299,
-      "title": "国际产品管培生",
-      "company": "广东博迈医疗科技股份有限公司",
-      "brand": "广东博迈医疗科技",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/LMFj1rpf1KEIiwt33au9J.ico",
-      "company_tags": [],
-      "url": "https://app.mokahr.com/campus-recruitment/brosmed/146155#/job/f8730819-241f-4800-aa5e-1b939255f4cb",
-      "status": "open",
-      "cities": [
-        "东莞"
-      ],
-      "locations": [
-        {
-          "country": "CN",
-          "province": "广东",
-          "city": "东莞"
-        }
-      ],
-      "recruit_type": "campus",
-      "category": "产品",
-      "subcategory": "产品经理",
-      "category_l3": "产品专员/助理",
-      "education_min": "bachelor",
-      "years_min": null,
-      "years_max": 1,
-      "industries": [
-        "医药/医疗"
-      ],
-      "majors": [
-        "生物医学工程",
-        "临床医学",
-        "医疗器械与装备工程"
-      ],
-      "graduation_requirement": "应届生或1年内经验",
-      "major_requirement": "临床医学、生物医学工程、医疗器械、生命科学、国际贸易等相关专业",
-      "major_status": "required",
-      "overseas_students": null,
-      "experience_level": "fresh",
-      "experience_requirement": "应届生或1年内经验",
-      "graduation_years": [],
-      "accepts_fresh_grad": true,
-      "deadline": null,
-      "internship": null,
-      "salary_min": 7500,
-      "salary_max": 9500,
-      "skills": [
-        "英语可作为工作语言",
-        "独立撰写英文材料",
-        "英文宣讲",
-        "商务沟通",
-        "逻辑分析",
-        "文字表达",
-        "结构化沟通能力"
-      ],
-      "posted_at": "2026-12-17T01:04:37",
-      "first_seen_at": "2026-12-17T19:11:38.689287",
-      "last_seen_at": "2026-12-21T19:12:28.401163"
+      "last_seen_at": "2026-12-22T19:20:44.781968"
     },
     {
       "id": 1212113,
@@ -1231,14 +1157,14 @@
       ],
       "posted_at": "2026-12-16T11:43:31",
       "first_seen_at": "2026-12-16T20:30:08.493775",
-      "last_seen_at": "2026-12-21T20:35:03.313040"
+      "last_seen_at": "2026-12-22T20:29:16.054637"
     },
     {
       "id": 1212947,
       "title": "G-产品推进工程师(J12732)",
       "company": "潍柴动力",
       "brand": "潍柴动力",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/4aG03Q1XRWoe1Cesm81NNQco.png",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/3IRlPd1YYEZB2aoOO31baExE.png",
       "company_tags": [
         "listed"
       ],
@@ -1289,7 +1215,7 @@
       ],
       "posted_at": "2026-12-16T09:23:19",
       "first_seen_at": "2026-12-16T22:14:20.355945",
-      "last_seen_at": "2026-12-21T22:14:20.116503"
+      "last_seen_at": "2026-12-22T22:13:17.458593"
     },
     {
       "id": 1211281,
@@ -1350,14 +1276,14 @@
       ],
       "posted_at": "2026-12-15T21:45:58.805000",
       "first_seen_at": "2026-12-16T19:13:46.237439",
-      "last_seen_at": "2026-12-21T19:10:16.289244"
+      "last_seen_at": "2026-12-22T19:12:42.090862"
     },
     {
       "id": 1210459,
       "title": "27校招-AI产品经理-数据中台",
       "company": "学而思",
       "brand": "学而思",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/1MEWRw1Uf2rC2GYask4bMvHz.ico",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/1sk84y4yJefN3fDgRMixyB3.png",
       "company_tags": [
         "listed"
       ],
@@ -1415,14 +1341,14 @@
       ],
       "posted_at": "2026-12-15T06:50:45",
       "first_seen_at": "2026-12-15T21:00:20.368161",
-      "last_seen_at": "2026-12-21T21:08:22.316681"
+      "last_seen_at": "2026-12-22T20:59:42.616947"
     },
     {
       "id": 1209854,
       "title": "27校招-AI产品经理-数据中台",
       "company": "好未来教育",
       "brand": "好未来教育",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/1MEWRw1Uf2rC2GYask4bMvHz.ico",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/1sk84y4yJefN3fDgRMixyB3.png",
       "company_tags": [
         "internet",
         "listed"
@@ -1481,7 +1407,7 @@
       ],
       "posted_at": "2026-12-15T06:50:45",
       "first_seen_at": "2026-12-15T20:27:19.125552",
-      "last_seen_at": "2026-12-21T20:19:02.614194"
+      "last_seen_at": "2026-12-22T20:15:06.046190"
     },
     {
       "id": 1209370,
@@ -1549,7 +1475,7 @@
       ],
       "posted_at": "2026-12-14T16:00:00",
       "first_seen_at": "2026-12-15T19:25:50.817746",
-      "last_seen_at": "2026-12-21T19:25:26.327494"
+      "last_seen_at": "2026-12-22T19:25:27.102153"
     },
     {
       "id": 1209088,
@@ -1618,14 +1544,14 @@
       ],
       "posted_at": "2026-12-14T16:00:00",
       "first_seen_at": "2026-12-15T19:23:20.993314",
-      "last_seen_at": "2026-12-21T19:22:13.979718"
+      "last_seen_at": "2026-12-22T19:22:15.872487"
     },
     {
       "id": 1210268,
       "title": "27校招-AI产品经理-数据中台",
       "company": "好未来集团",
       "brand": "好未来集团",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/1MEWRw1Uf2rC2GYask4bMvHz.ico",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/1sk84y4yJefN3fDgRMixyB3.png",
       "company_tags": [
         "listed"
       ],
@@ -1683,7 +1609,7 @@
       ],
       "posted_at": "2026-12-14T06:40:24",
       "first_seen_at": "2026-12-15T20:55:00.802680",
-      "last_seen_at": "2026-12-21T21:10:23.338547"
+      "last_seen_at": "2026-12-22T20:58:42.135616"
     },
     {
       "id": 1208453,
@@ -1740,7 +1666,7 @@
       ],
       "posted_at": "2026-12-14T02:39:25",
       "first_seen_at": "2026-12-14T22:36:28.409438",
-      "last_seen_at": "2026-12-21T22:36:27.788617"
+      "last_seen_at": "2026-12-22T22:34:45.541634"
     },
     {
       "id": 1206839,
@@ -1795,14 +1721,14 @@
       ],
       "posted_at": "2026-12-14T02:18:03",
       "first_seen_at": "2026-12-14T19:24:58.694228",
-      "last_seen_at": "2026-12-21T19:23:03.512154"
+      "last_seen_at": "2026-12-22T19:23:05.554832"
     },
     {
       "id": 1205585,
       "title": "AI产品经理",
       "company": "货拉拉",
       "brand": "货拉拉",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/phGWk3qANeb1kDZ854FUp9x.ico",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/PABzr34j0QR2WZvto1qbDxU.png",
       "company_tags": [
         "internet",
         "unicorn"
@@ -1845,14 +1771,14 @@
       ],
       "posted_at": "2026-12-11T08:28:14",
       "first_seen_at": "2026-12-11T22:01:42.647672",
-      "last_seen_at": "2026-12-21T21:15:36.633953"
+      "last_seen_at": "2026-12-22T21:08:16.622841"
     },
     {
       "id": 1205469,
       "title": "AI产品经理",
       "company": "货拉拉",
       "brand": "货拉拉",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/phGWk3qANeb1kDZ854FUp9x.ico",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/PABzr34j0QR2WZvto1qbDxU.png",
       "company_tags": [
         "internet",
         "unicorn"
@@ -1894,7 +1820,7 @@
       ],
       "posted_at": "2026-12-11T08:28:14",
       "first_seen_at": "2026-12-11T21:11:55.041807",
-      "last_seen_at": "2026-12-21T20:34:59.718205"
+      "last_seen_at": "2026-12-22T20:30:01.277934"
     },
     {
       "id": 1202297,
@@ -1961,7 +1887,7 @@
       ],
       "posted_at": "2026-12-10T07:23:36",
       "first_seen_at": "2026-12-10T20:15:58.598801",
-      "last_seen_at": "2026-12-21T19:58:59.476702"
+      "last_seen_at": "2026-12-22T19:53:01.481257"
     },
     {
       "id": 1203594,
@@ -2016,7 +1942,7 @@
       ],
       "posted_at": "2026-12-10T06:16:35",
       "first_seen_at": "2026-12-11T13:09:59.604786",
-      "last_seen_at": "2026-12-21T19:53:16.966463"
+      "last_seen_at": "2026-12-22T20:09:29.736801"
     },
     {
       "id": 1203596,
@@ -2073,14 +1999,14 @@
       ],
       "posted_at": "2026-12-10T06:16:04",
       "first_seen_at": "2026-12-11T13:09:59.604786",
-      "last_seen_at": "2026-12-21T19:53:16.966463"
+      "last_seen_at": "2026-12-22T20:09:29.736801"
     },
     {
       "id": 1203166,
       "title": "管培生（产品方向）-面向2027届-北京",
       "company": "金山办公",
       "brand": "金山办公",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/1cRrLf3YJs0H1rkcIS1qa6r1.ico",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/4CgFWY2cm6eU1U7Vxt23ohPI.png",
       "company_tags": [
         "listed"
       ],
@@ -2129,14 +2055,14 @@
       ],
       "posted_at": "2026-12-10T01:59:09",
       "first_seen_at": "2026-12-11T05:13:11.971553",
-      "last_seen_at": "2026-12-21T20:45:24.859664"
+      "last_seen_at": "2026-12-22T20:39:25.791239"
     },
     {
       "id": 1203796,
       "title": "解决方案工程师（海外）(J16812)",
       "company": "国轩高科",
       "brand": "国轩高科",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/42SP0r2dnamb1XOZ9q1lFiHp.png",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/330ofI3ef7rw1cfxET1CXwGP.png",
       "company_tags": [
         "listed"
       ],
@@ -2183,14 +2109,14 @@
       ],
       "posted_at": "2026-12-10T01:42:32",
       "first_seen_at": "2026-12-11T17:42:57.532391",
-      "last_seen_at": "2026-12-21T20:52:22.211095"
+      "last_seen_at": "2026-12-22T21:06:23.410771"
     },
     {
       "id": 1201210,
       "title": "硬件产品经理（照明）",
       "company": "智岩科技",
       "brand": "智岩科技",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/1jwokU10kQQ72qFVlw4v5AOx.ico",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/yOGdD2pXRyrjcb1pcRhpB.png",
       "company_tags": [
         "unicorn",
         "foreign"
@@ -2243,14 +2169,14 @@
       ],
       "posted_at": "2026-12-09T06:16:56",
       "first_seen_at": "2026-12-09T21:38:13.296639",
-      "last_seen_at": "2026-12-21T21:16:25.600949"
+      "last_seen_at": "2026-12-22T21:22:26.424414"
     },
     {
       "id": 1209671,
       "title": "产品经理",
       "company": "广州乐牛软件科技有限公司",
       "brand": "广州乐牛软件科技",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/4p28yw34Od0HxUPaads8Md.ico",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/48tfI51TQ8GL1p9rQ221GGwN.png",
       "company_tags": [],
       "url": "https://app.mokahr.com/campus-recruitment/leniu/144966#/job/97e41f47-0498-4dc8-969d-0cd0e2be9a36",
       "status": "open",
@@ -2296,7 +2222,7 @@
       "skills": [],
       "posted_at": "2026-12-09T01:55:06",
       "first_seen_at": "2026-12-15T20:00:00.115453",
-      "last_seen_at": "2026-12-21T20:02:07.365597"
+      "last_seen_at": "2026-12-22T19:59:56.305559"
     },
     {
       "id": 1199291,
@@ -2362,14 +2288,14 @@
       ],
       "posted_at": "2026-12-09T01:35:44",
       "first_seen_at": "2026-12-09T19:29:43.275539",
-      "last_seen_at": "2026-12-21T19:22:42.887766"
+      "last_seen_at": "2026-12-22T19:22:44.625343"
     },
     {
       "id": 1199615,
       "title": "AI产品经理（航服27年校招）",
       "company": "中远海运科技股份有限公司",
       "brand": "中远海运科技",
-      "company_logo_url": null,
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/lB0gSiTz3cskYp4tTc1F.png",
       "company_tags": [
         "listed"
       ],
@@ -2455,14 +2381,14 @@
       ],
       "posted_at": "2026-12-08T16:00:00",
       "first_seen_at": "2026-12-09T19:41:05.725730",
-      "last_seen_at": "2026-12-21T19:29:19.639331"
+      "last_seen_at": "2026-12-22T19:29:20.742017"
     },
     {
       "id": 1198777,
       "title": "AI产品经理（航服27年校招）",
       "company": "中远海运科技股份有限公司",
       "brand": "中远海运科技",
-      "company_logo_url": null,
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/lB0gSiTz3cskYp4tTc1F.png",
       "company_tags": [
         "soe",
         "listed"
@@ -2549,14 +2475,14 @@
       ],
       "posted_at": "2026-12-08T16:00:00",
       "first_seen_at": "2026-12-09T19:05:22.289758",
-      "last_seen_at": "2026-12-21T19:06:03.131071"
+      "last_seen_at": "2026-12-22T19:05:27.716726"
     },
     {
       "id": 1199722,
       "title": "AI产品工程师(J13869)",
       "company": "深圳市智显机器人科技有限公司",
       "brand": "深圳市智显机器人科技",
-      "company_logo_url": null,
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/4qDwea2dTw2UL5lrC3iabEf.png",
       "company_tags": [
         "listed"
       ],
@@ -2622,14 +2548,14 @@
       ],
       "posted_at": "2026-12-08T05:45:14",
       "first_seen_at": "2026-12-09T19:47:12.856151",
-      "last_seen_at": "2026-12-21T22:18:44.769867"
+      "last_seen_at": "2026-12-22T22:18:23.677953"
     },
     {
       "id": 1194871,
       "title": "2027届校招-助理IT产品经理-运营方向（无锡）",
       "company": "雅迪科技集团有限公司",
       "brand": "雅迪科技集团",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/3QAguK4dsny712frJd30m0TP.png",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/3Q0uJX25pxsB3s9Njc1GQZwn.png",
       "company_tags": [
         "listed"
       ],
@@ -2688,14 +2614,14 @@
       ],
       "posted_at": "2026-12-07T05:37:38",
       "first_seen_at": "2026-12-07T19:34:39.107633",
-      "last_seen_at": "2026-12-21T20:56:28.854991"
+      "last_seen_at": "2026-12-22T20:50:26.022542"
     },
     {
       "id": 1194873,
       "title": "2027届校招-助理IT产品经理-产品方向（无锡）",
       "company": "雅迪科技集团有限公司",
       "brand": "雅迪科技集团",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/3QAguK4dsny712frJd30m0TP.png",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/3Q0uJX25pxsB3s9Njc1GQZwn.png",
       "company_tags": [
         "listed"
       ],
@@ -2749,14 +2675,14 @@
       ],
       "posted_at": "2026-12-07T05:31:38",
       "first_seen_at": "2026-12-07T19:34:39.107633",
-      "last_seen_at": "2026-12-21T20:56:28.854991"
+      "last_seen_at": "2026-12-22T20:50:26.022542"
     },
     {
       "id": 1196259,
       "title": "27校招-产品经理-用户数据中台",
       "company": "好未来集团",
       "brand": "好未来集团",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/1MEWRw1Uf2rC2GYask4bMvHz.ico",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/1sk84y4yJefN3fDgRMixyB3.png",
       "company_tags": [
         "listed"
       ],
@@ -2806,14 +2732,14 @@
       ],
       "posted_at": "2026-12-07T03:16:01",
       "first_seen_at": "2026-12-07T21:21:58.225824",
-      "last_seen_at": "2026-12-21T21:10:23.338547"
+      "last_seen_at": "2026-12-22T20:58:42.135616"
     },
     {
       "id": 1197597,
       "title": "27校招-产品经理-用户数据中台",
       "company": "好未来教育",
       "brand": "好未来教育",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/1MEWRw1Uf2rC2GYask4bMvHz.ico",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/1sk84y4yJefN3fDgRMixyB3.png",
       "company_tags": [
         "internet",
         "listed"
@@ -2864,14 +2790,14 @@
       ],
       "posted_at": "2026-12-07T03:14:51",
       "first_seen_at": "2026-12-08T20:07:52.661020",
-      "last_seen_at": "2026-12-21T20:19:02.614194"
+      "last_seen_at": "2026-12-22T20:15:06.046190"
     },
     {
       "id": 1194875,
       "title": "2027-终端AI产品经理",
       "company": "鼎桥技术",
       "brand": "鼎桥技术",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/2wQqH83slNYedYOxq63SgX.ico",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/whriB1msIQUVeYzH1v9meE.png",
       "company_tags": [],
       "url": "https://td-tech.zhiye.com/social/detail?jobAdId=58ca8685-b3e3-43aa-9ddf-7569f8b14a5f",
       "status": "open",
@@ -2924,7 +2850,7 @@
       ],
       "posted_at": "2026-12-07T02:44:09",
       "first_seen_at": "2026-12-07T19:34:49.479929",
-      "last_seen_at": "2026-12-21T22:16:34.084654"
+      "last_seen_at": "2026-12-22T22:16:35.760333"
     },
     {
       "id": 1194557,
@@ -2980,7 +2906,7 @@
       ],
       "posted_at": "2026-12-07T01:39:28.916000",
       "first_seen_at": "2026-12-07T19:18:57.694565",
-      "last_seen_at": "2026-12-21T19:10:16.289244"
+      "last_seen_at": "2026-12-22T19:12:42.090862"
     },
     {
       "id": 1194560,
@@ -3051,14 +2977,14 @@
       ],
       "posted_at": "2026-12-07T01:15:45.035000",
       "first_seen_at": "2026-12-07T19:18:57.694565",
-      "last_seen_at": "2026-12-21T19:10:16.289244"
+      "last_seen_at": "2026-12-22T19:12:42.090862"
     },
     {
       "id": 1192411,
       "title": "【27届校招】海外渠道培训及运营数字化培训生",
       "company": "小鹏汽车",
       "brand": "小鹏汽车",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/42QIkllVal8mgmaC7i3N4.ico",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/DUu8Ypwuh6qDcPlLHj00.png",
       "company_tags": [
         "unicorn",
         "listed"
@@ -3119,14 +3045,14 @@
       ],
       "posted_at": "2026-12-03T17:54:04.448000",
       "first_seen_at": "2026-12-04T19:50:25.113551",
-      "last_seen_at": "2026-12-21T19:36:24.029797"
+      "last_seen_at": "2026-12-22T19:36:20.769820"
     },
     {
       "id": 1192402,
       "title": "【27届校招】海外渠道培训及运营数字化培训生",
       "company": "小鹏汽车",
       "brand": "小鹏汽车",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/42QIkllVal8mgmaC7i3N4.ico",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/DUu8Ypwuh6qDcPlLHj00.png",
       "company_tags": [
         "unicorn",
         "listed"
@@ -3186,14 +3112,14 @@
       ],
       "posted_at": "2026-12-03T17:54:04.448000",
       "first_seen_at": "2026-12-04T19:50:10.947744",
-      "last_seen_at": "2026-12-21T19:36:02.787849"
+      "last_seen_at": "2026-12-22T19:35:59.953670"
     },
     {
       "id": 1192194,
       "title": "2027届产品培训生",
       "company": "中国—东盟信息港股份有限公司",
       "brand": "中国—东盟信息港",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/1P1Owj1w1Tza3m2dwOSZ65Q.png",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/4g5otu2Ac1b41nTKJV1JBGvu.png",
       "company_tags": [
         "soe",
         "unicorn"
@@ -3263,7 +3189,7 @@
       ],
       "posted_at": "2026-12-03T16:00:00",
       "first_seen_at": "2026-12-04T19:35:11.880382",
-      "last_seen_at": "2026-12-21T19:25:19.617866"
+      "last_seen_at": "2026-12-22T19:25:20.474530"
     },
     {
       "id": 1188650,
@@ -3321,7 +3247,7 @@
       ],
       "posted_at": "2026-12-03T15:00:00",
       "first_seen_at": "2026-12-03T17:55:16.779765",
-      "last_seen_at": "2026-12-21T20:56:22.838487"
+      "last_seen_at": "2026-12-22T20:19:18.657750"
     },
     {
       "id": 1188648,
@@ -3377,7 +3303,7 @@
       ],
       "posted_at": "2026-12-03T15:00:00",
       "first_seen_at": "2026-12-03T17:55:16.779765",
-      "last_seen_at": "2026-12-21T20:56:22.838487"
+      "last_seen_at": "2026-12-22T20:19:18.657750"
     },
     {
       "id": 1191606,
@@ -3432,14 +3358,14 @@
       ],
       "posted_at": "2026-12-03T12:35:47",
       "first_seen_at": "2026-12-03T20:13:03.035685",
-      "last_seen_at": "2026-12-21T22:28:31.825088"
+      "last_seen_at": "2026-12-22T22:26:31.147444"
     },
     {
       "id": 1185150,
       "title": "伊利2027届校招-人力培训生（总部-数字化）",
       "company": "伊利股份",
       "brand": "伊利",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/2oaTDL4wmGeA3ZbQYz1OxUR.png",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/3V7JM74tVwx4KrpFo21n9cn.png",
       "company_tags": [
         "listed"
       ],
@@ -3493,14 +3419,14 @@
       ],
       "posted_at": "2026-12-03T07:37:25",
       "first_seen_at": "2026-12-03T16:17:34.557735",
-      "last_seen_at": "2026-12-21T19:01:06.843255"
+      "last_seen_at": "2026-12-22T19:01:09.453067"
     },
     {
       "id": 1184599,
       "title": "2027-校招-RTE产品经理",
       "company": "声网",
       "brand": "声网",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/3C31Zx3XcmYK2C4OrP1J3WHc.png",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/1h85cc2IUqYj20fI85WStt.png",
       "company_tags": [
         "unicorn",
         "listed"
@@ -3555,14 +3481,14 @@
       ],
       "posted_at": "2026-12-02T02:58:49",
       "first_seen_at": "2026-12-03T16:10:57.606008",
-      "last_seen_at": "2026-12-21T21:15:27.245031"
+      "last_seen_at": "2026-12-22T21:07:36.724315"
     },
     {
       "id": 1185244,
       "title": "车云中台开发员【2027博士招聘】",
       "company": "中国一汽",
       "brand": "中国一汽",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/4dBLOq3FkFAK4vxGdL3qg4P7.ico",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/a0k6r3i5Ohr33x1vE2NiulI.png",
       "company_tags": [
         "soe"
       ],
@@ -3610,7 +3536,7 @@
       ],
       "posted_at": "2026-12-02T01:57:25",
       "first_seen_at": "2026-12-03T16:08:22.948385",
-      "last_seen_at": "2026-12-21T19:35:19.171111"
+      "last_seen_at": "2026-12-22T19:46:05.012356"
     },
     {
       "id": 1185003,
@@ -3666,7 +3592,7 @@
       ],
       "posted_at": "2026-12-02T01:00:00",
       "first_seen_at": "2026-12-03T16:17:35.787808",
-      "last_seen_at": "2026-12-21T19:13:08.122422"
+      "last_seen_at": "2026-12-22T19:13:06.965699"
     },
     {
       "id": 1184185,
@@ -3721,7 +3647,7 @@
       ],
       "posted_at": "2026-12-02T01:00:00",
       "first_seen_at": "2026-12-03T16:06:09.315116",
-      "last_seen_at": "2026-12-21T19:07:10.902003"
+      "last_seen_at": "2026-12-22T19:07:02.115617"
     },
     {
       "id": 1186222,
@@ -3783,7 +3709,7 @@
       ],
       "posted_at": "2026-12-01T01:42:19.469000",
       "first_seen_at": "2026-12-03T16:37:58.761779",
-      "last_seen_at": "2026-12-21T19:27:16.183705"
+      "last_seen_at": "2026-12-22T19:25:13.730560"
     },
     {
       "id": 1184926,
@@ -3838,7 +3764,7 @@
       ],
       "posted_at": "2026-12-01T01:36:07.635000",
       "first_seen_at": "2026-12-03T16:11:38.968709",
-      "last_seen_at": "2026-12-21T19:10:16.289244"
+      "last_seen_at": "2026-12-22T19:12:42.090862"
     },
     {
       "id": 1184927,
@@ -3897,14 +3823,14 @@
       ],
       "posted_at": "2026-12-01T01:26:27.944000",
       "first_seen_at": "2026-12-03T16:11:38.968709",
-      "last_seen_at": "2026-12-21T19:10:16.289244"
+      "last_seen_at": "2026-12-22T19:12:42.090862"
     },
     {
       "id": 1201100,
       "title": "产品岗00160982",
       "company": "思特奇",
       "brand": "思特奇",
-      "company_logo_url": null,
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/3h44Ja1WgYOqVjsf9MLtkX.png",
       "company_tags": [
         "listed"
       ],
@@ -3952,14 +3878,14 @@
       ],
       "posted_at": "2026-11-30T21:18:25",
       "first_seen_at": "2026-12-09T21:24:57.568133",
-      "last_seen_at": "2026-12-21T20:46:59.303624"
+      "last_seen_at": "2026-12-22T20:38:41.937318"
     },
     {
       "id": 1183263,
       "title": "保险产品经理",
       "company": "货拉拉",
       "brand": "货拉拉",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/phGWk3qANeb1kDZ854FUp9x.ico",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/PABzr34j0QR2WZvto1qbDxU.png",
       "company_tags": [
         "internet",
         "unicorn"
@@ -4014,14 +3940,14 @@
       ],
       "posted_at": "2026-11-30T16:06:39",
       "first_seen_at": "2026-11-30T21:46:04.683025",
-      "last_seen_at": "2026-12-21T20:35:03.856843"
+      "last_seen_at": "2026-12-22T20:30:05.719366"
     },
     {
       "id": 1183262,
       "title": "保险产品经理",
       "company": "货拉拉",
       "brand": "货拉拉",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/phGWk3qANeb1kDZ854FUp9x.ico",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/PABzr34j0QR2WZvto1qbDxU.png",
       "company_tags": [
         "internet",
         "unicorn"
@@ -4076,14 +4002,14 @@
       ],
       "posted_at": "2026-11-30T16:06:39",
       "first_seen_at": "2026-11-30T21:46:04.272431",
-      "last_seen_at": "2026-12-21T20:35:02.066194"
+      "last_seen_at": "2026-12-22T20:30:03.968917"
     },
     {
       "id": 1183261,
       "title": "保险产品经理",
       "company": "货拉拉",
       "brand": "货拉拉",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/phGWk3qANeb1kDZ854FUp9x.ico",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/PABzr34j0QR2WZvto1qbDxU.png",
       "company_tags": [
         "internet",
         "unicorn"
@@ -4138,7 +4064,7 @@
       ],
       "posted_at": "2026-11-30T16:06:39",
       "first_seen_at": "2026-11-30T21:46:03.979466",
-      "last_seen_at": "2026-12-21T20:34:59.718205"
+      "last_seen_at": "2026-12-22T20:30:01.277934"
     },
     {
       "id": 1188706,
@@ -4193,14 +4119,14 @@
       ],
       "posted_at": "2026-11-30T16:00:00",
       "first_seen_at": "2026-12-03T17:55:16.779765",
-      "last_seen_at": "2026-12-21T20:56:22.838487"
+      "last_seen_at": "2026-12-22T20:19:18.657750"
     },
     {
       "id": 1183701,
       "title": "AI产品经理（成都）【2027届秋招】(J73294)",
       "company": "贝壳",
       "brand": "贝壳",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/2oZJgc3AELa3WWAgi1pU7rf.ico",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/1uM8ih2My309u6OSg2Ydl1b.png",
       "company_tags": [
         "internet",
         "unicorn",
@@ -4259,7 +4185,7 @@
       ],
       "posted_at": "2026-11-30T15:17:45",
       "first_seen_at": "2026-11-30T23:06:10.558622",
-      "last_seen_at": "2026-12-21T21:30:23.461290"
+      "last_seen_at": "2026-12-22T21:30:22.804393"
     },
     {
       "id": 1179004,
@@ -4329,7 +4255,7 @@
       ],
       "posted_at": "2026-11-27T18:44:20",
       "first_seen_at": "2026-11-27T22:18:53.284530",
-      "last_seen_at": "2026-12-21T19:53:16.966463"
+      "last_seen_at": "2026-12-22T20:09:29.736801"
     },
     {
       "id": 1179003,
@@ -4390,7 +4316,7 @@
       ],
       "posted_at": "2026-11-27T18:44:20",
       "first_seen_at": "2026-11-27T22:18:53.284530",
-      "last_seen_at": "2026-12-21T19:53:16.966463"
+      "last_seen_at": "2026-12-22T20:09:29.736801"
     },
     {
       "id": 1179002,
@@ -4452,7 +4378,7 @@
       ],
       "posted_at": "2026-11-27T18:44:20",
       "first_seen_at": "2026-11-27T22:18:53.284530",
-      "last_seen_at": "2026-12-21T19:53:16.966463"
+      "last_seen_at": "2026-12-22T20:09:29.736801"
     },
     {
       "id": 1179001,
@@ -4514,7 +4440,7 @@
       ],
       "posted_at": "2026-11-27T18:44:20",
       "first_seen_at": "2026-11-27T22:18:53.284530",
-      "last_seen_at": "2026-12-21T19:53:16.966463"
+      "last_seen_at": "2026-12-22T20:09:29.736801"
     },
     {
       "id": 1179000,
@@ -4576,7 +4502,7 @@
       ],
       "posted_at": "2026-11-27T18:44:20",
       "first_seen_at": "2026-11-27T22:18:53.284530",
-      "last_seen_at": "2026-12-21T19:53:16.966463"
+      "last_seen_at": "2026-12-22T20:09:29.736801"
     },
     {
       "id": 1178012,
@@ -4631,14 +4557,14 @@
       ],
       "posted_at": "2026-11-27T11:02:31",
       "first_seen_at": "2026-11-27T20:26:43.373444",
-      "last_seen_at": "2026-12-21T19:05:18.683591"
+      "last_seen_at": "2026-12-22T19:05:26.485304"
     },
     {
       "id": 1178039,
       "title": "校招 - 智能座舱产品经理",
       "company": "蔚来",
       "brand": "蔚来",
-      "company_logo_url": null,
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/2bm5St1pv6qj39AbO72pQuUH.png",
       "company_tags": [
         "listed"
       ],
@@ -4680,14 +4606,14 @@
       "skills": [],
       "posted_at": "2026-11-27T10:14:59.224000",
       "first_seen_at": "2026-11-27T20:31:52.835269",
-      "last_seen_at": "2026-12-21T19:25:53.788759"
+      "last_seen_at": "2026-12-22T19:23:53.225550"
     },
     {
       "id": 1178019,
       "title": "校招 - 智能座舱产品经理",
       "company": "蔚来",
       "brand": "蔚来",
-      "company_logo_url": null,
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/2bm5St1pv6qj39AbO72pQuUH.png",
       "company_tags": [
         "listed"
       ],
@@ -4729,14 +4655,14 @@
       "skills": [],
       "posted_at": "2026-11-27T10:14:59.224000",
       "first_seen_at": "2026-11-27T20:30:01.990608",
-      "last_seen_at": "2026-12-21T19:25:02.393385"
+      "last_seen_at": "2026-12-22T19:23:02.636438"
     },
     {
       "id": 1178671,
       "title": "青岛-管培生（个客产品管理/风控方向）（2027）",
       "company": "太保财险",
       "brand": "太保财险",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/2nNaMCclxFq1ARpbX1iIw5U.png",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/1JA8JM32y2YwcCImX5hSVY.png",
       "company_tags": [
         "soe"
       ],
@@ -4799,14 +4725,14 @@
       ],
       "posted_at": "2026-11-27T09:44:49",
       "first_seen_at": "2026-11-27T21:26:59.007807",
-      "last_seen_at": "2026-12-21T19:12:06.042003"
+      "last_seen_at": "2026-12-22T19:11:10.437317"
     },
     {
       "id": 1177817,
       "title": "支付产品经理-拉美地区",
       "company": "度小满科技（北京）有限公司",
       "brand": "度小满科技",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/2SJSOc1148Vl2dN64KTJg30.ico",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/3cgkkQsBjnK3foYE07erwD.png",
       "company_tags": [
         "unicorn"
       ],
@@ -4861,14 +4787,14 @@
       ],
       "posted_at": "2026-11-27T06:34:19.734000",
       "first_seen_at": "2026-11-27T20:01:07.291353",
-      "last_seen_at": "2026-12-21T20:42:23.470973"
+      "last_seen_at": "2026-12-22T20:44:23.245248"
     },
     {
       "id": 1178783,
       "title": "校招-国际化饮料产品经理",
       "company": "元气森林",
       "brand": "元气森林",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/1VcGNl1mKPda1iNLJM3Rdq93.png",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/R5KDG2ayezo21L6EVNVnTo.png",
       "company_tags": [
         "unicorn"
       ],
@@ -4912,7 +4838,7 @@
       ],
       "posted_at": "2026-11-27T02:01:35.139000",
       "first_seen_at": "2026-11-27T21:34:00.597506",
-      "last_seen_at": "2026-12-21T19:15:35.609312"
+      "last_seen_at": "2026-12-22T19:13:39.213309"
     },
     {
       "id": 1182845,
@@ -4976,7 +4902,7 @@
       ],
       "posted_at": "2026-11-27T00:00:00",
       "first_seen_at": "2026-11-30T21:15:12.701659",
-      "last_seen_at": "2026-12-21T19:07:04.890131"
+      "last_seen_at": "2026-12-22T19:07:45.167117"
     },
     {
       "id": 1182844,
@@ -5039,7 +4965,7 @@
       ],
       "posted_at": "2026-11-27T00:00:00",
       "first_seen_at": "2026-11-30T21:15:12.701659",
-      "last_seen_at": "2026-12-21T19:07:04.890131"
+      "last_seen_at": "2026-12-22T19:07:45.167117"
     },
     {
       "id": 1182843,
@@ -5102,14 +5028,14 @@
       ],
       "posted_at": "2026-11-27T00:00:00",
       "first_seen_at": "2026-11-30T21:15:12.701659",
-      "last_seen_at": "2026-12-21T19:07:04.890131"
+      "last_seen_at": "2026-12-22T19:07:45.167117"
     },
     {
       "id": 1178756,
       "title": "产品经理（交安27年校招）",
       "company": "中远海运科技股份有限公司",
       "brand": "中远海运科技",
-      "company_logo_url": null,
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/lB0gSiTz3cskYp4tTc1F.png",
       "company_tags": [
         "listed"
       ],
@@ -5165,14 +5091,14 @@
       ],
       "posted_at": "2026-11-27T00:00:00",
       "first_seen_at": "2026-11-27T21:30:55.508853",
-      "last_seen_at": "2026-12-21T19:29:19.639331"
+      "last_seen_at": "2026-12-22T19:29:20.742017"
     },
     {
       "id": 1178118,
       "title": "产品经理（交安27年校招）",
       "company": "中远海运科技股份有限公司",
       "brand": "中远海运科技",
-      "company_logo_url": null,
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/lB0gSiTz3cskYp4tTc1F.png",
       "company_tags": [
         "soe",
         "listed"
@@ -5231,7 +5157,7 @@
       ],
       "posted_at": "2026-11-27T00:00:00",
       "first_seen_at": "2026-11-27T20:37:18.983462",
-      "last_seen_at": "2026-12-21T19:06:03.131071"
+      "last_seen_at": "2026-12-22T19:05:27.716726"
     },
     {
       "id": 1177772,
@@ -5289,14 +5215,14 @@
       ],
       "posted_at": "2026-11-27T00:00:00",
       "first_seen_at": "2026-11-27T19:53:27.317910",
-      "last_seen_at": "2026-12-21T20:30:41.864168"
+      "last_seen_at": "2026-12-22T20:38:23.432091"
     },
     {
       "id": 1176340,
       "title": "张家港产品管理工程师（2027届）(J11752)",
       "company": "新点软件",
       "brand": "新点软件",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/3NWwYH2fWnEr3WYXwE2VuNSb.ico",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/2xT6bY3flwqm1QcPVw4wAxGI.png",
       "company_tags": [
         "listed"
       ],
@@ -5348,7 +5274,7 @@
       ],
       "posted_at": "2026-11-26T16:15:23",
       "first_seen_at": "2026-11-26T23:11:50.128916",
-      "last_seen_at": "2026-12-21T20:54:36.585989"
+      "last_seen_at": "2026-12-22T21:08:36.866391"
     },
     {
       "id": 1176209,
@@ -5399,7 +5325,7 @@
       "skills": [],
       "posted_at": "2026-11-26T09:17:11",
       "first_seen_at": "2026-11-26T22:49:02.732356",
-      "last_seen_at": "2026-12-21T22:38:56.530950"
+      "last_seen_at": "2026-12-22T22:38:49.585012"
     },
     {
       "id": 1173008,
@@ -5452,14 +5378,14 @@
       ],
       "posted_at": "2026-11-25T15:55:44",
       "first_seen_at": "2026-11-25T21:36:53.227965",
-      "last_seen_at": "2026-12-21T20:26:30.020813"
+      "last_seen_at": "2026-12-22T20:23:06.359100"
     },
     {
       "id": 1172160,
       "title": "产品专员",
       "company": "中免日上互联科技有限公司",
       "brand": "中免日上互联科技",
-      "company_logo_url": null,
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/1hHRO914OwmU2L8lIks1iKG.png",
       "company_tags": [
         "listed"
       ],
@@ -5518,14 +5444,14 @@
       ],
       "posted_at": "2026-11-25T11:11:11",
       "first_seen_at": "2026-11-25T20:32:05.724603",
-      "last_seen_at": "2026-12-21T19:19:40.928312"
+      "last_seen_at": "2026-12-22T19:19:51.901227"
     },
     {
       "id": 1171719,
       "title": "数字经济\n产品经理",
       "company": "新华网股份有限公司",
       "brand": "新华网",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/DgZ5Q7YlEn4fUVeC4lUg7K.ico",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/3g6olBXgiN2EB7pS2FUffU.png",
       "company_tags": [
         "soe",
         "internet",
@@ -5582,7 +5508,7 @@
       "title": "产品经理",
       "company": "新华网股份有限公司",
       "brand": "新华网",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/DgZ5Q7YlEn4fUVeC4lUg7K.ico",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/3g6olBXgiN2EB7pS2FUffU.png",
       "company_tags": [
         "soe",
         "internet",
@@ -5704,14 +5630,14 @@
       ],
       "posted_at": "2026-11-25T00:00:00",
       "first_seen_at": "2026-11-25T19:07:39.543280",
-      "last_seen_at": "2026-12-21T20:44:42.558386"
+      "last_seen_at": "2026-12-22T19:23:05.868046"
     },
     {
       "id": 1170294,
       "title": "AI产品策划助理（27届校招）",
       "company": "多益网络有限公司",
       "brand": "多益网络",
-      "company_logo_url": null,
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/3Gd7vE3UVnZ220ASyX3N0fXc.png",
       "company_tags": [
         "unicorn"
       ],
@@ -5769,445 +5695,7 @@
       ],
       "posted_at": "2026-11-24T00:00:00",
       "first_seen_at": "2026-11-25T19:00:17.252539",
-      "last_seen_at": "2026-12-21T20:56:22.838487"
-    },
-    {
-      "id": 1163979,
-      "title": "AI解决方案岗",
-      "company": "平安集团",
-      "brand": "中国平安",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/19eU062Lch9i4cHFoG4A0mSI.ico",
-      "company_tags": [
-        "listed"
-      ],
-      "url": "https://campus.pingan.com/positionDetail?positionId=5e4d5de913ed392a927895e068d71281",
-      "status": "open",
-      "cities": [
-        "上海"
-      ],
-      "locations": [
-        {
-          "country": "CN",
-          "province": "上海",
-          "city": "上海"
-        }
-      ],
-      "recruit_type": "campus",
-      "category": "产品",
-      "subcategory": "产品经理",
-      "category_l3": "AI产品经理",
-      "education_min": "master",
-      "years_min": 0,
-      "years_max": 0,
-      "industries": [
-        "金融"
-      ],
-      "majors": [],
-      "graduation_requirement": null,
-      "major_requirement": null,
-      "major_status": "unknown",
-      "overseas_students": null,
-      "experience_level": "fresh",
-      "experience_requirement": "应届 / 无经验",
-      "graduation_years": [],
-      "accepts_fresh_grad": true,
-      "deadline": null,
-      "internship": null,
-      "salary_min": null,
-      "salary_max": null,
-      "skills": [
-        "Agent搭建经验",
-        "AI基础知识",
-        "深度学习",
-        "机器学习",
-        "LLM",
-        "NLP",
-        "搜索技术",
-        "AI模型训练数据标注",
-        "算法优化",
-        "Prompt工程",
-        "RAG架构",
-        "Harness工程",
-        "产品前端功能及用户体验设计",
-        "后端平台设计",
-        "数据分析能力",
-        "业务理解能力",
-        "项目管理能力"
-      ],
-      "posted_at": "2026-11-23T18:22:02",
-      "first_seen_at": "2026-11-23T19:08:02.898265",
-      "last_seen_at": "2026-12-21T20:53:14.040452"
-    },
-    {
-      "id": 1166386,
-      "title": "业务设计（业主服务方向）【2027届秋招】(J73242)",
-      "company": "贝壳",
-      "brand": "贝壳",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/2oZJgc3AELa3WWAgi1pU7rf.ico",
-      "company_tags": [
-        "internet",
-        "unicorn",
-        "listed"
-      ],
-      "url": "https://ke.zhiye.com/campus/detail?jobAdId=dd4111e5-e22c-4bf1-ae04-41a78a5b15be",
-      "status": "open",
-      "cities": [
-        "北京"
-      ],
-      "locations": [
-        {
-          "country": "CN",
-          "province": "北京",
-          "city": "北京"
-        }
-      ],
-      "recruit_type": "campus",
-      "category": "产品",
-      "subcategory": "产品经理",
-      "category_l3": "产品经理",
-      "education_min": "bachelor",
-      "years_min": 0,
-      "years_max": 0,
-      "industries": [
-        "建筑/房地产"
-      ],
-      "majors": [
-        "数学类",
-        "心理学类",
-        "计算机类",
-        "管理科学与工程类",
-        "工业工程"
-      ],
-      "graduation_requirement": "业务设计（业主服务方向）【2027届秋招】(J73242)\n本科及以上学历，毕业时间：2026年9月-2027年8月，专业不限，经济、管理、心理、计算机、数学、工业工程等相关专业优先；",
-      "major_requirement": "专业不限，经济、管理、心理、计算机、数学、工业工程等相关专业优先",
-      "major_status": "unrestricted",
-      "overseas_students": null,
-      "experience_level": "fresh",
-      "experience_requirement": "应届 / 无经验",
-      "graduation_years": [
-        2026,
-        2027
-      ],
-      "accepts_fresh_grad": true,
-      "deadline": null,
-      "internship": null,
-      "salary_min": null,
-      "salary_max": null,
-      "skills": [
-        "逻辑分析",
-        "结构化表达",
-        "快速学习能力",
-        "沟通协作能力",
-        "大模型",
-        "信息梳理",
-        "分析推演",
-        "原型或轻量代码构建"
-      ],
-      "posted_at": "2026-11-23T17:25:44",
-      "first_seen_at": "2026-11-23T23:08:43.855772",
-      "last_seen_at": "2026-12-21T21:30:23.461290"
-    },
-    {
-      "id": 1168288,
-      "title": "平台产品经理",
-      "company": "网易互娱",
-      "brand": "网易互娱",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/2BnYAU4oi1M944HSAYuCEa.ico",
-      "company_tags": [],
-      "url": "https://campus.game.163.com/app/detail/index?id=4881&projectId=104",
-      "status": "open",
-      "cities": [
-        "广州",
-        "信阳"
-      ],
-      "locations": [
-        {
-          "country": "CN",
-          "province": "广东",
-          "city": "广州"
-        },
-        {
-          "country": "CN",
-          "province": "河南",
-          "city": "信阳"
-        }
-      ],
-      "recruit_type": "campus",
-      "category": "产品",
-      "subcategory": "产品经理",
-      "category_l3": "产品经理",
-      "education_min": null,
-      "years_min": 0,
-      "years_max": 0,
-      "industries": [
-        "互联网/软件"
-      ],
-      "majors": [],
-      "graduation_requirement": "校招生作为核心骨干定位，业务倾斜培养资源，多位核心岗位负责人均由校招生成长而来。",
-      "major_requirement": null,
-      "major_status": "unknown",
-      "overseas_students": true,
-      "experience_level": "fresh",
-      "experience_requirement": null,
-      "graduation_years": [],
-      "accepts_fresh_grad": true,
-      "deadline": null,
-      "internship": null,
-      "salary_min": null,
-      "salary_max": null,
-      "skills": [
-        "编写需求文档",
-        "洞察、分析能力"
-      ],
-      "posted_at": "2026-11-23T09:24:45",
-      "first_seen_at": "2026-11-24T19:58:46.425442",
-      "last_seen_at": "2026-12-21T20:41:00.493235"
-    },
-    {
-      "id": 1165128,
-      "title": "校招 - 用户研究【体系搭建岗】",
-      "company": "蔚来",
-      "brand": "蔚来",
-      "company_logo_url": null,
-      "company_tags": [
-        "listed"
-      ],
-      "url": "https://nio.jobs.feishu.cn/campus/position/7711282078461282569/detail",
-      "status": "open",
-      "cities": [
-        "上海"
-      ],
-      "locations": [
-        {
-          "country": "CN",
-          "province": "上海",
-          "city": "上海"
-        }
-      ],
-      "recruit_type": "campus",
-      "category": "产品",
-      "subcategory": "产品经理",
-      "category_l3": "用户研究",
-      "education_min": "bachelor",
-      "years_min": 0,
-      "years_max": 0,
-      "industries": [
-        "汽车"
-      ],
-      "majors": [
-        "统计学",
-        "数据科学",
-        "计算机类"
-      ],
-      "graduation_requirement": "本岗位面向 2027 届应届毕业生，定位为团队内“AI 提效先锋”与“敏捷研究支持者”。你将深度参与用户价值体系的数字化建设，协助负责人利用 AI 工具与大模型能力，将调研数据转化为可落地的效率工具与洞察产品；同时支持海外市场进入的前期用户调研，以及上市车型的闭环体验运营工作。\n2027 届本科及以上应届毕业生，统计学、数据科学、计算机、人机交互等相关专业优先。",
-      "major_requirement": "2027 届本科及以上应届毕业生，统计学、数据科学、计算机、人机交互等相关专业优先。",
-      "major_status": "unknown",
-      "overseas_students": true,
-      "experience_level": "fresh",
-      "experience_requirement": "应届 / 无经验",
-      "graduation_years": [
-        2027
-      ],
-      "accepts_fresh_grad": true,
-      "deadline": null,
-      "internship": null,
-      "salary_min": null,
-      "salary_max": null,
-      "skills": [
-        "AI 工具",
-        "大模型解决工作中的难题与挑战",
-        "Python 或 SQL 基础",
-        "Pandas 清洗",
-        "Excel 自动化",
-        "基本统计分析方法",
-        "英语读写"
-      ],
-      "posted_at": "2026-11-23T08:33:37.865000",
-      "first_seen_at": "2026-11-23T20:33:52.834586",
-      "last_seen_at": "2026-12-21T19:25:53.788759"
-    },
-    {
-      "id": 1165129,
-      "title": "校招 - 座舱语音体验产品经理",
-      "company": "蔚来",
-      "brand": "蔚来",
-      "company_logo_url": null,
-      "company_tags": [
-        "listed"
-      ],
-      "url": "https://nio.jobs.feishu.cn/campus/position/7711280899077687593/detail",
-      "status": "open",
-      "cities": [
-        "上海"
-      ],
-      "locations": [
-        {
-          "country": "CN",
-          "province": "上海",
-          "city": "上海"
-        }
-      ],
-      "recruit_type": "campus",
-      "category": "产品",
-      "subcategory": "产品经理",
-      "category_l3": "AI产品经理",
-      "education_min": null,
-      "years_min": 0,
-      "years_max": 0,
-      "industries": [
-        "汽车"
-      ],
-      "majors": [],
-      "graduation_requirement": null,
-      "major_requirement": null,
-      "major_status": "unknown",
-      "overseas_students": true,
-      "experience_level": "fresh",
-      "experience_requirement": "具备自然语言理解、人机交互相关实习或产品经验",
-      "graduation_years": [],
-      "accepts_fresh_grad": true,
-      "deadline": null,
-      "internship": null,
-      "salary_min": null,
-      "salary_max": null,
-      "skills": [
-        "自然语言理解",
-        "人机交互",
-        "产品交付能力",
-        "PRD",
-        "流程图",
-        "埋点",
-        "验收口径",
-        "语音体验的数据评估指标",
-        "用户旅程设计能力",
-        "数据和用研",
-        "大模型在对话场景的能力与阶段性边界",
-        "定量/定性的方式",
-        "经营意识",
-        "产品方案在体验、性能、成本等维度的平衡",
-        "AI 工具辅助快速验证体验原型",
-        "交互 demo"
-      ],
-      "posted_at": "2026-11-23T08:29:33.600000",
-      "first_seen_at": "2026-11-23T20:33:52.834586",
-      "last_seen_at": "2026-12-21T19:25:53.788759"
-    },
-    {
-      "id": 1165123,
-      "title": "校招 - 座舱语音体验产品经理",
-      "company": "蔚来",
-      "brand": "蔚来",
-      "company_logo_url": null,
-      "company_tags": [
-        "listed"
-      ],
-      "url": "https://nio.jobs.feishu.cn/campus/position/7711280899077687593/detail",
-      "status": "open",
-      "cities": [
-        "上海"
-      ],
-      "locations": [
-        {
-          "country": "CN",
-          "province": "上海",
-          "city": "上海"
-        }
-      ],
-      "recruit_type": "campus",
-      "category": "产品",
-      "subcategory": "产品经理",
-      "category_l3": "AI产品经理",
-      "education_min": null,
-      "years_min": 0,
-      "years_max": 0,
-      "industries": [
-        "汽车"
-      ],
-      "majors": [],
-      "graduation_requirement": "校招 - 座舱语音体验产品经理",
-      "major_requirement": null,
-      "major_status": "unknown",
-      "overseas_students": true,
-      "experience_level": "fresh",
-      "experience_requirement": "应届 / 无经验",
-      "graduation_years": [],
-      "accepts_fresh_grad": true,
-      "deadline": null,
-      "internship": null,
-      "salary_min": null,
-      "salary_max": null,
-      "skills": [
-        "自然语言理解",
-        "人机交互",
-        "产品交付能力",
-        "PRD",
-        "流程图",
-        "埋点与验收口径",
-        "语音体验的数据评估指标",
-        "用户旅程设计能力",
-        "大模型在对话场景的能力与阶段性边界",
-        "定量/定性的方式论证观点",
-        "AI 工具辅助快速验证体验原型"
-      ],
-      "posted_at": "2026-11-23T08:29:33.600000",
-      "first_seen_at": "2026-11-23T20:31:52.948261",
-      "last_seen_at": "2026-12-21T19:25:02.393385"
-    },
-    {
-      "id": 1165445,
-      "title": "华润守正--产品经理岗（应届-人工智能方向）",
-      "company": "华润现代服务（深圳）有限公司",
-      "brand": "华润现代服务",
-      "company_logo_url": null,
-      "company_tags": [
-        "soe",
-        "listed"
-      ],
-      "url": "https://www.iguopin.com/job/detail?id=228350864119565448",
-      "status": "open",
-      "cities": [
-        "深圳"
-      ],
-      "locations": [
-        {
-          "country": "CN",
-          "province": "广东",
-          "city": "深圳"
-        }
-      ],
-      "recruit_type": "campus",
-      "category": "产品",
-      "subcategory": "产品经理",
-      "category_l3": "AI产品经理",
-      "education_min": "master",
-      "years_min": 0,
-      "years_max": 0,
-      "industries": [
-        "专业服务"
-      ],
-      "majors": [
-        "人工智能",
-        "计算机类"
-      ],
-      "graduation_requirement": "华润守正--产品经理岗（应届-人工智能方向）",
-      "major_requirement": "硕士及以上学历，计算机、人工智能等相关专业。",
-      "major_status": "required",
-      "overseas_students": null,
-      "experience_level": "fresh",
-      "experience_requirement": "应届生",
-      "graduation_years": [],
-      "accepts_fresh_grad": true,
-      "deadline": null,
-      "internship": null,
-      "salary_min": 9000,
-      "salary_max": 9500,
-      "skills": [
-        "产品思维与需求分析能力",
-        "产品设计工具及开发流程"
-      ],
-      "posted_at": "2026-11-23T00:00:00",
-      "first_seen_at": "2026-11-23T21:12:22.014997",
-      "last_seen_at": "2026-12-21T19:06:57.616740"
+      "last_seen_at": "2026-12-22T20:19:18.657750"
     }
   ]
 }
