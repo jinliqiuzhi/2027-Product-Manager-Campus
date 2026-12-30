@@ -1,8 +1,8 @@
 # 2027 产品经理校招岗位清单（每日更新）· 锦鲤求职
 
-最近 30 天企业官网新发布的产品经理方向的校招岗位，兼顾 2026 届春招补录与 2027 届校招，共 **80** 个，每天自动更新。
+最近 30 天企业官网新发布的产品经理方向的校招岗位，兼顾 2026 届春招补录与 2027 届校招，共 **77** 个，每天自动更新。
 
-最近更新：**2026-12-29**（北京时间）｜⭐ 欢迎点击右上角 **Star / Watch** 收藏追更，不错过每日新增官网校招与实习岗位。
+最近更新：**2026-12-30**（北京时间）｜⭐ 欢迎点击右上角 **Star / Watch** 收藏追更，不错过每日新增官网校招与实习岗位。
 
 ---
 
@@ -16,7 +16,7 @@
   </a>
 </p>
 
-<p>本页仅展示最新 <b>80</b> 条。前往 <b><a href="https://jinliqiuzhi.com/jobs/directions/campus/product.html?utm_source=github&utm_medium=readme_site&utm_campaign=2027_product-manager_campus">锦鲤求职 · 产品经理校招全量岗位</a></b> 按城市、学历、薪资筛选全量在招岗位：</p>
+<p>本页仅展示最新 <b>77</b> 条。前往 <b><a href="https://jinliqiuzhi.com/jobs/directions/campus/product.html?utm_source=github&utm_medium=readme_site&utm_campaign=2027_product-manager_campus">锦鲤求职 · 产品经理校招全量岗位</a></b> 按城市、学历、薪资筛选全量在招岗位：</p>
 
 <p>
   <a href="https://jinliqiuzhi.com/jobs/directions/campus/product.html?utm_source=github&utm_medium=readme_site&utm_campaign=2027_product-manager_campus">
@@ -30,12 +30,12 @@
 
 ## 目录
 
-- [产品经理](#产品经理)（38）
+- [产品经理](#产品经理)（36）
 - [AI产品经理](#ai产品经理)（23）
 - [产品专员/助理](#产品专员助理)（5）
-- [硬件产品经理](#硬件产品经理)（4）
 - [数据产品经理](#数据产品经理)（4）
 - [需求分析工程师](#需求分析工程师)（4）
+- [硬件产品经理](#硬件产品经理)（3）
 - [化妆品产品经理](#化妆品产品经理)（1）
 - [其他](#其他)（1）
 
@@ -44,6 +44,9 @@
 | 公司 | 岗位（点击投递） | 城市 | 发布日 | 截止 |
 |---|---|---|---|---|
 | **博世** | **[JMP-Light Commercial Air Conditioning Product & R&D (HC)](https://jinliqiuzhi.com/jobs/1228355.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_product-manager_campus&utm_content=%E4%BA%A7%E5%93%81%E7%BB%8F%E7%90%86)** | — | 2026-12-28 | — |
+| ↳ | **[JMP-Light Commercial Air Conditioning Product & R&D (HC)](https://jinliqiuzhi.com/jobs/1227433.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_product-manager_campus&utm_content=%E4%BA%A7%E5%93%81%E7%BB%8F%E7%90%86)** | — | 2026-12-28 | — |
+| ↳ | **[JMP-Light Commercial Air Conditioning Product & R&D (HC)](https://jinliqiuzhi.com/jobs/1227353.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_product-manager_campus&utm_content=%E4%BA%A7%E5%93%81%E7%BB%8F%E7%90%86)** | — | 2026-12-28 | — |
+| **长春一汽国际招标** | **[产品设计工程师（生态产品方向）](https://jinliqiuzhi.com/jobs/1230505.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_product-manager_campus&utm_content=%E4%BA%A7%E5%93%81%E7%BB%8F%E7%90%86)** | 长春 | 2026-12-28 | — |
 | **新华三** | **[产品经理（智能运维）(J18832)](https://jinliqiuzhi.com/jobs/1226417.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_product-manager_campus&utm_content=%E4%BA%A7%E5%93%81%E7%BB%8F%E7%90%86)** | 北京、杭州 | 2026-12-25 | — |
 | ↳ | **[产品经理（增值）(J18831)](https://jinliqiuzhi.com/jobs/1226416.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_product-manager_campus&utm_content=%E4%BA%A7%E5%93%81%E7%BB%8F%E7%90%86)** | 北京、杭州 | 2026-12-25 | — |
 | **北京现代摩比斯汽车配件** | **[汽车用品开发岗(J14574)](https://jinliqiuzhi.com/jobs/1222573.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_product-manager_campus&utm_content=%E4%BA%A7%E5%93%81%E7%BB%8F%E7%90%86)** | 北京 | 2026-12-23 | — |
@@ -76,16 +79,13 @@
 | ↳ | **[车辆相关产品经理](https://jinliqiuzhi.com/jobs/1184185.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_product-manager_campus&utm_content=%E4%BA%A7%E5%93%81%E7%BB%8F%E7%90%86)** | 贵阳 | 2026-12-02 | — |
 | **抖音集团** | **[支付应用产品经理 - 财经业务](https://jinliqiuzhi.com/jobs/1184926.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_product-manager_campus&utm_content=%E4%BA%A7%E5%93%81%E7%BB%8F%E7%90%86)** | 北京 | 2026-12-01 | — |
 | ↳ | **[用户增长运营产品经理 - 财经业务](https://jinliqiuzhi.com/jobs/1184927.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_product-manager_campus&utm_content=%E4%BA%A7%E5%93%81%E7%BB%8F%E7%90%86)** | 北京 | 2026-12-01 | — |
-| **思特奇** | **[产品岗00160982](https://jinliqiuzhi.com/jobs/1201100.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_product-manager_campus&utm_content=%E4%BA%A7%E5%93%81%E7%BB%8F%E7%90%86)** | 北京 | 2026-12-01 | — |
-| **货拉拉** | **[保险产品经理](https://jinliqiuzhi.com/jobs/1183263.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_product-manager_campus&utm_content=%E4%BA%A7%E5%93%81%E7%BB%8F%E7%90%86)** | 深圳 | 2026-12-01 | — |
-| ↳ | **[保险产品经理](https://jinliqiuzhi.com/jobs/1183262.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_product-manager_campus&utm_content=%E4%BA%A7%E5%93%81%E7%BB%8F%E7%90%86)** | 深圳 | 2026-12-01 | — |
-| ↳ | **[保险产品经理](https://jinliqiuzhi.com/jobs/1183261.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_product-manager_campus&utm_content=%E4%BA%A7%E5%93%81%E7%BB%8F%E7%90%86)** | 深圳 | 2026-12-01 | — |
-| **河南省视博电子** | **[产品经理（官方ETC）](https://jinliqiuzhi.com/jobs/1188706.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_product-manager_campus&utm_content=%E4%BA%A7%E5%93%81%E7%BB%8F%E7%90%86)** | 郑州 | 2026-12-01 | — |
 
 ## AI产品经理
 
 | 公司 | 岗位（点击投递） | 城市 | 发布日 | 截止 |
 |---|---|---|---|---|
+| **贝壳** | **[AI产品经理（家装设计方向）【2027届秋招】(J73497)](https://jinliqiuzhi.com/jobs/1230786.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_product-manager_campus&utm_content=AI%E4%BA%A7%E5%93%81%E7%BB%8F%E7%90%86)** | 北京 | 2026-12-29 | — |
+| **华润双鹤药业** | **[管培生（北京-AI 解决方案）](https://jinliqiuzhi.com/jobs/1229268.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_product-manager_campus&utm_content=AI%E4%BA%A7%E5%93%81%E7%BB%8F%E7%90%86)** | 北京 | 2026-12-29 | — |
 | **沐瞳科技** | **[【2027届秋招】AI Native 产品经理（游戏美术向）](https://jinliqiuzhi.com/jobs/1227602.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_product-manager_campus&utm_content=AI%E4%BA%A7%E5%93%81%E7%BB%8F%E7%90%86)** | 上海 | 2026-12-28 | — |
 | **浙江新和成** | **[IT岗 AI产品经理(J12334)](https://jinliqiuzhi.com/jobs/1223467.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_product-manager_campus&utm_content=AI%E4%BA%A7%E5%93%81%E7%BB%8F%E7%90%86)** | 绍兴 | 2026-12-23 | — |
 | **字节跳动** | **[AI产品经理（模型训练策略方向） - AI数据与安全](https://jinliqiuzhi.com/jobs/1215283.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_product-manager_campus&utm_content=AI%E4%BA%A7%E5%93%81%E7%BB%8F%E7%90%86)** | 北京 | 2026-12-18 | — |
@@ -100,7 +100,6 @@
 | **好未来集团** | **[27校招-AI产品经理-数据中台](https://jinliqiuzhi.com/jobs/1210268.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_product-manager_campus&utm_content=AI%E4%BA%A7%E5%93%81%E7%BB%8F%E7%90%86)** | 北京 | 2026-12-14 | — |
 | **货拉拉** | **[AI产品经理](https://jinliqiuzhi.com/jobs/1205585.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_product-manager_campus&utm_content=AI%E4%BA%A7%E5%93%81%E7%BB%8F%E7%90%86)** | — | 2026-12-11 | — |
 | ↳ | **[AI产品经理](https://jinliqiuzhi.com/jobs/1205469.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_product-manager_campus&utm_content=AI%E4%BA%A7%E5%93%81%E7%BB%8F%E7%90%86)** | — | 2026-12-11 | — |
-| **蚂蚁集团** | **[【医学专项】蚂蚁健康-医学策略（临床专科/中医/泛健康方向）-杭州/北京](https://jinliqiuzhi.com/jobs/1202297.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_product-manager_campus&utm_content=AI%E4%BA%A7%E5%93%81%E7%BB%8F%E7%90%86)** | 杭州、北京 | 2026-12-10 | — |
 | **北京神舟航天软件技术** | **[AI咨询工程师-工业制造方向-27校招(J10269)](https://jinliqiuzhi.com/jobs/1199291.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_product-manager_campus&utm_content=AI%E4%BA%A7%E5%93%81%E7%BB%8F%E7%90%86)** | 北京 | 2026-12-09 | — |
 | **中远海运科技** | **[AI产品经理（航服27年校招）](https://jinliqiuzhi.com/jobs/1199615.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_product-manager_campus&utm_content=AI%E4%BA%A7%E5%93%81%E7%BB%8F%E7%90%86)** | 上海、广州、深圳 | 2026-12-09 | — |
 | ↳ | **[AI产品经理（航服27年校招）](https://jinliqiuzhi.com/jobs/1198777.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_product-manager_campus&utm_content=AI%E4%BA%A7%E5%93%81%E7%BB%8F%E7%90%86)** | 上海、广州、深圳 | 2026-12-09 | — |
@@ -108,7 +107,6 @@
 | **鼎桥技术** | **[2027-终端AI产品经理](https://jinliqiuzhi.com/jobs/1194875.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_product-manager_campus&utm_content=AI%E4%BA%A7%E5%93%81%E7%BB%8F%E7%90%86)** | 成都 | 2026-12-07 | — |
 | **字节跳动** | **[增长平台产品经理（抖音AI产品人才校招） - 抖音](https://jinliqiuzhi.com/jobs/1194557.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_product-manager_campus&utm_content=AI%E4%BA%A7%E5%93%81%E7%BB%8F%E7%90%86)** | 北京 | 2026-12-07 | — |
 | **中国—东盟信息港** | **[2027届产品培训生](https://jinliqiuzhi.com/jobs/1192194.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_product-manager_campus&utm_content=AI%E4%BA%A7%E5%93%81%E7%BB%8F%E7%90%86)** | 南宁、北京、深圳 | 2026-12-04 | — |
-| **贝壳** | **[AI产品经理（成都）【2027届秋招】(J73294)](https://jinliqiuzhi.com/jobs/1183701.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_product-manager_campus&utm_content=AI%E4%BA%A7%E5%93%81%E7%BB%8F%E7%90%86)** | 成都 | 2026-11-30 | — |
 
 ## 产品专员/助理
 
@@ -119,15 +117,6 @@
 | ↳ | **[2027届校招-助理IT产品经理-产品方向（无锡）](https://jinliqiuzhi.com/jobs/1194873.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_product-manager_campus&utm_content=%E4%BA%A7%E5%93%81%E4%B8%93%E5%91%98%2F%E5%8A%A9%E7%90%86)** | 无锡 | 2026-12-07 | — |
 | **字节跳动** | **[金融风控产品经理 - 国际支付](https://jinliqiuzhi.com/jobs/1194560.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_product-manager_campus&utm_content=%E4%BA%A7%E5%93%81%E4%B8%93%E5%91%98%2F%E5%8A%A9%E7%90%86)** | 北京、上海 | 2026-12-07 | — |
 | **伊利** | **[伊利2027届校招-人力培训生（总部-数字化）](https://jinliqiuzhi.com/jobs/1185150.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_product-manager_campus&utm_content=%E4%BA%A7%E5%93%81%E4%B8%93%E5%91%98%2F%E5%8A%A9%E7%90%86)** | 呼和浩特 | 2026-12-03 | — |
-
-## 硬件产品经理
-
-| 公司 | 岗位（点击投递） | 城市 | 发布日 | 截止 |
-|---|---|---|---|---|
-| **博世** | **[JMP-Light Commercial Air Conditioning Product & R&D (HC)](https://jinliqiuzhi.com/jobs/1227433.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_product-manager_campus&utm_content=%E7%A1%AC%E4%BB%B6%E4%BA%A7%E5%93%81%E7%BB%8F%E7%90%86)** | — | 2026-12-28 | — |
-| **新华三** | **[产品经理（微模块）(J18833)](https://jinliqiuzhi.com/jobs/1226419.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_product-manager_campus&utm_content=%E7%A1%AC%E4%BB%B6%E4%BA%A7%E5%93%81%E7%BB%8F%E7%90%86)** | 北京、杭州 | 2026-12-25 | — |
-| **国轩高科** | **[解决方案工程师（海外）(J16812)](https://jinliqiuzhi.com/jobs/1203796.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_product-manager_campus&utm_content=%E7%A1%AC%E4%BB%B6%E4%BA%A7%E5%93%81%E7%BB%8F%E7%90%86)** | 上海 | 2026-12-10 | — |
-| **智岩科技** | **[硬件产品经理（照明）](https://jinliqiuzhi.com/jobs/1201210.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_product-manager_campus&utm_content=%E7%A1%AC%E4%BB%B6%E4%BA%A7%E5%93%81%E7%BB%8F%E7%90%86)** | 深圳 | 2026-12-09 | — |
 
 ## 数据产品经理
 
@@ -146,6 +135,14 @@
 | **TCL** | **[数字化管培生（产品经理方向）](https://jinliqiuzhi.com/jobs/1215206.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_product-manager_campus&utm_content=%E9%9C%80%E6%B1%82%E5%88%86%E6%9E%90%E5%B7%A5%E7%A8%8B%E5%B8%88)** | 惠州 | 2026-12-18 | — |
 | **中化学数智科技** | **[需求分析岗(001024)](https://jinliqiuzhi.com/jobs/1215338.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_product-manager_campus&utm_content=%E9%9C%80%E6%B1%82%E5%88%86%E6%9E%90%E5%B7%A5%E7%A8%8B%E5%B8%88)** | 北京 | 2026-12-18 | — |
 | ↳ | **[需求分析岗(001024)](https://jinliqiuzhi.com/jobs/1215192.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_product-manager_campus&utm_content=%E9%9C%80%E6%B1%82%E5%88%86%E6%9E%90%E5%B7%A5%E7%A8%8B%E5%B8%88)** | 北京 | 2026-12-18 | — |
+
+## 硬件产品经理
+
+| 公司 | 岗位（点击投递） | 城市 | 发布日 | 截止 |
+|---|---|---|---|---|
+| **新华三** | **[产品经理（微模块）(J18833)](https://jinliqiuzhi.com/jobs/1226419.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_product-manager_campus&utm_content=%E7%A1%AC%E4%BB%B6%E4%BA%A7%E5%93%81%E7%BB%8F%E7%90%86)** | 北京、杭州 | 2026-12-25 | — |
+| **国轩高科** | **[解决方案工程师（海外）(J16812)](https://jinliqiuzhi.com/jobs/1203796.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_product-manager_campus&utm_content=%E7%A1%AC%E4%BB%B6%E4%BA%A7%E5%93%81%E7%BB%8F%E7%90%86)** | 上海 | 2026-12-10 | — |
+| **智岩科技** | **[硬件产品经理（照明）](https://jinliqiuzhi.com/jobs/1201210.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_product-manager_campus&utm_content=%E7%A1%AC%E4%BB%B6%E4%BA%A7%E5%93%81%E7%BB%8F%E7%90%86)** | 深圳 | 2026-12-09 | — |
 
 ## 化妆品产品经理
 
